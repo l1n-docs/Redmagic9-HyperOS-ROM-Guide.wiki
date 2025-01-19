@@ -1,5 +1,3 @@
-### Hi! Please follow this guide clearly, as any misstep may result in your device being bricked.  
-
 ***
 
 ### Software Requirements  
