@@ -17,5 +17,6 @@
 ***
 
 ### Notes
+* **The fingerprint sensor, fan, shoulder triggers and Game Mode switch do not work.**
 * I translated the tool's prompts using DeepL, as the program is in Chinese.
 * Please disable your antivirus, for some reason it interferes with the Qualcomm drivers.
