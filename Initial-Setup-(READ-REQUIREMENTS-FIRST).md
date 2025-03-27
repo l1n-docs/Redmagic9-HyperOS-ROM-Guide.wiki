@@ -11,7 +11,7 @@
 ## Windows setup
 * Use the command prompt to enter your HyperOS ROM folder  
 > e.g.: `cd C:\Users\xyz\Downloads\HyperOS\`
-* Once done, type in the following:  
+* Once done, type in the following (windows 10 only):  
 
 > `chcp 936`  
 
